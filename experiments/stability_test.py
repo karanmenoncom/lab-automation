@@ -34,7 +34,7 @@ MFC_PORT         = 'COM2'
 # Temperature
 TARGET_TEMP      = 375.0   # °C — ramp target
 RAMP_RATE        = 10.0    # °C/min
-AI2_SAFETY_LIMIT = 85.0    # °C — AI2 shutoff threshold
+AI2_SAFETY_LIMIT = 85.0    # °C — AI2 shutoff threshold ; For temperature profiling AI2_SAFET_LIMIT can be disabled by putting it a high number from 85-> 600 °C to use the second thermocouple to measure surface temperature
 
 # Hold durations
 HOLD_DURATION    = 3 * 60  # minutes — hold at temp
