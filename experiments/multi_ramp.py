@@ -38,7 +38,7 @@ RAMP1_TARGET      = 200.0   # °C — first ramp target
 RAMP1_RATE        = 10.0    # °C/min
 RAMP2_TARGET      = 600.0   # °C — second ramp target
 RAMP2_RATE        = 1.0     # °C/min
-AI2_SAFETY_LIMIT  = 85.0    # °C — AI2 shutoff threshold
+AI2_SAFETY_LIMIT  = 85.0    # °C — AI2 shutoff threshold; For temperature profiling AI2_SAFET_LIMIT can be disabled by putting it a high number from 85-> 600 °C to use the second thermocouple to measure surface temperature
 
 # Hold/cool durations (minutes)
 HOLD1_DURATION    = 15      # minutes — hold at 200°C
