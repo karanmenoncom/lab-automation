@@ -37,7 +37,7 @@ MFC_PORT         = 'COM2'
 
 TARGET_TEMP      = 550.0    # °C
 RAMP_RATE        = 10.0     # °C/min
-AI2_SAFETY_LIMIT = 85.0     # °C
+AI2_SAFETY_LIMIT = 85.0     # °C For temperature profiling AI2_SAFET_LIMIT can be disabled by putting it a high number from 85-> 600C to use the second thermocouple to measure surface temperature
 
 LOG_INTERVAL     = 5 * 60   # seconds (5 minutes)
 
