@@ -28,7 +28,7 @@ from heartbeat import write_heartbeat, clear_heartbeat
 WATLOW_PORT      = 'COM4'
 TARGET_TEMP      = 400.0    # °C — ramp target
 RAMP_RATE        = 10.0     # °C/min
-AI2_SAFETY_LIMIT = 85.0     # °C — AI2 shutoff threshold
+AI2_SAFETY_LIMIT = 85.0     # °C — AI2 shutoff threshold; For temperature profiling AI2_SAFET_LIMIT can be disabled by putting it a high number from 85-> 600 °C to use the second thermocouple to measure surface temperature
 HOLD_DURATION    = 3 * 60   # minutes — hold at target temp
 LOG_INTERVAL     = 5 * 60   # seconds (5 minutes)
 
