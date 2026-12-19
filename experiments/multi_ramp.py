@@ -46,7 +46,7 @@ HOLD2_DURATION    = 15      # minutes — hold at 600°C
 COOL_DURATION     = 20      # minutes — post-heater-off
 
 # Logging
-LOG_INTERVAL      = 5 * 60  # seconds (5 minutes)
+LOG_INTERVAL      = 0.5 * 60  # seconds (5 minutes)
 
 # MFC flow configurations {channel: flow_mL_min}
 FLOW_RAMP1 = {1: 0,  2: 0, 3: 20, 4: 4}   # ramp to 200°C
